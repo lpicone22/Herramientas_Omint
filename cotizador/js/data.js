@@ -26,16 +26,16 @@ window.CONFIG = {
 /* grupo: "sin" = sin copagos | "con" = con copagos | "otros"
    copagos: true / false / null (null = se muestra "Consultar")            */
 window.PLANES = {
-  "Plan 2500_24":       { grupo: "sin",     copagos: false, "18_25":  125006, "26_35":  160559, "36_54":  211299, "55_59":  358211, "60_plus":  618369, child1:  108871, child2plus:   93910 },
-  "Plan 4021_22":       { grupo: "sin",     copagos: false, "18_25":  125551, "26_35":  172618, "36_54":  213299, "55_59":  368072, "60_plus":  620283, child1:  109155, child2plus:   94281 },
-  "Plan 4500_23":       { grupo: "sin",     copagos: false, "18_25":  141231, "26_35":  172968, "36_54":  240346, "55_59":  414289, "60_plus":  698414, child1:  122667, child2plus:  106344 },
-  "Plan 6500_21":       { grupo: "sin",     copagos: false, "18_25":  199353, "26_35":  285035, "36_54":  333863, "55_59":  559475, "60_plus":  833062, child1:  173899, child2plus:  151259 },
-  "Plan 8500_21":       { grupo: "sin",     copagos: false, "18_25":  342777, "26_35":  456593, "36_54":  600952, "55_59":  837615, "60_plus": 1141444, child1:  300349, child2plus:  262129 },
+  "Plan 2500_24":       { grupo: "sin",     copagos: false, "18_25":  127756, "26_35":  164091, "36_54":  215948, "55_59":  366092, "60_plus":  631973, child1:  111266, child2plus:   95976 },
+  "Plan 4021_22":       { grupo: "sin",     copagos: false, "18_25":  128313, "26_35":  176416, "36_54":  217992, "55_59":  376170, "60_plus":  633929, child1:  111556, child2plus:   96355 },
+  "Plan 4500_23":       { grupo: "sin",     copagos: false, "18_25":  144338, "26_35":  176773, "36_54":  245634, "55_59":  423403, "60_plus":  713779, child1:  125366, child2plus:  108684 },
+  "Plan 6500_21":       { grupo: "sin",     copagos: false, "18_25":  203739, "26_35":  291306, "36_54":  341208, "55_59":  571783, "60_plus":  851389, child1:  177725, child2plus:  154587 },
+  "Plan 8500_21":       { grupo: "sin",     copagos: false, "18_25":  350318, "26_35":  466638, "36_54":  614173, "55_59":  856043, "60_plus": 1166556, child1:  306957, child2plus:  267896 },
 
-  "Plan 2500_20":       { grupo: "con",     copagos: true , "18_25":   89643, "26_35":  122739, "36_54":  160424, "55_59":  303220, "60_plus":  442384, child1:   85215, child2plus:   76692 },
-  "Plan 4021_20":       { grupo: "con",     copagos: true , "18_25":   91325, "26_35":  123951, "36_54":  160375, "55_59":  305716, "60_plus":  450596, child1:   84806, child2plus:   79153 },
-  "Plan 4500_20":       { grupo: "con",     copagos: true , "18_25":  104815, "26_35":  140311, "36_54":  185161, "55_59":  354709, "60_plus":  520285, child1:   99150, child2plus:   92872 },
-  "Plan 6500_20":       { grupo: "con",     copagos: true , "18_25":  127744, "26_35":  179573, "36_54":  220546, "55_59":  427042, "60_plus":  608820, child1:  119114, child2plus:  111574 },
+  "Plan 2500_20":       { grupo: "con",     copagos: true , "18_25":   91615, "26_35":  125439, "36_54":  163953, "55_59":  309891, "60_plus":  452116, child1:   87090, child2plus:   78379 },
+  "Plan 4021_20":       { grupo: "con",     copagos: true , "18_25":   93334, "26_35":  126678, "36_54":  163903, "55_59":  312442, "60_plus":  460509, child1:   86672, child2plus:   80894 },
+  "Plan 4500_20":       { grupo: "con",     copagos: true , "18_25":  107121, "26_35":  143398, "36_54":  189235, "55_59":  362513, "60_plus":  531731, child1:  101331, child2plus:   94915 },
+  "Plan 6500_20":       { grupo: "con",     copagos: true , "18_25":  130554, "26_35":  183524, "36_54":  225398, "55_59":  436437, "60_plus":  622214, child1:  121735, child2plus:  114029 },
 
-  "Plan COMUNIDAD_SC":  { grupo: "otros",   copagos: null , "18_25":  106252, "26_35":  136472, "36_54":  179603, "55_59":  304480, "60_plus":  525611, child1:   92544, child2plus:   79823 }
+  "Plan COMUNIDAD_SC":  { grupo: "otros",   copagos: null , "18_25":  108590, "26_35":  139474, "36_54":  183554, "55_59":  311179, "60_plus":  537174, child1:   94580, child2plus:   81579 }
 };
