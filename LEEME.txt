@@ -1,12 +1,9 @@
 HERRAMIENTAS DE VENTAS OMINT - archivos de la carpeta (todos juntos, en la misma carpeta del hosting)
 
-index.html          Pantalla de inicio: Cotizador / Alta PYME / Solo débito automático
-alta.html           Alta PYME completa (v3.3, igual que antes)
+index.html          Alta PYME completa (v3.3) con el botón "Solo débito automático" arriba
 debito.html         Solo débito automático (v1.0)
 formulario_omint.pdf  Pack de 11 páginas del alta (con descuento 20% y Tiempos de espera v1.3)
 debito_omint.pdf    Formulario de débito automático (1 página)
 cotizador.xlsx      Lista de precios AMBA
 
 Para publicar: subir/reemplazar TODOS estos archivos en la carpeta de GitHub y esperar el tilde verde en Actions. Abrir con Ctrl+F5.
-El botón "Cotizador" del inicio apunta a la dirección que está en index.html (línea COTIZADOR_URL).
-Los links de firma que ya se enviaron (index.html#c=...) siguen funcionando: se redirigen solos a alta.html.
