@@ -1,27 +1,12 @@
-HERRAMIENTAS OMINT PYME - cotizadordigital.store
+HERRAMIENTAS DE VENTAS OMINT - archivos de la carpeta (todos juntos, en la misma carpeta del hosting)
 
-ESTRUCTURA
-  index.html        pagina de inicio (botones Cotizador / Altas y firmas)
-  CNAME             dominio propio (no borrar)
-  .nojekyll         necesario para GitHub Pages (no borrar)
-  cotizador/        cotizador  -> cotizadordigital.store/cotizador/
-  altas/            app de altas y firmas -> cotizadordigital.store/altas/
+index.html          Pantalla de inicio: Cotizador / Alta PYME / Solo débito automático
+alta.html           Alta PYME completa (v3.3, igual que antes)
+debito.html         Solo débito automático (v1.0)
+formulario_omint.pdf  Pack de 11 páginas del alta (con descuento 20% y Tiempos de espera v1.3)
+debito_omint.pdf    Formulario de débito automático (1 página)
+cotizador.xlsx      Lista de precios AMBA
 
-ACTUALIZAR
-  Precios del cotizador:      cotizador/js/data.js
-  Precios de la app de altas: reemplazar altas/cotizador.xlsx (mismo nombre)
-  Formulario de Omint:        reemplazar altas/formulario_omint.pdf (mismo nombre)
-                              y probar un alta de punta a punta.
-
-OJO AL SUBIR ARCHIVOS
-  - Los nombres tienen que quedar exactos: sin " (1)", sin punto ni espacio al final.
-  - Subir cada archivo dentro de su carpeta.
-  - Despues de cada cambio, esperar el tilde verde y abrir con Ctrl + F5.
-
-LOGIN (usuario y clave)
-  El inicio, el cotizador y la app de altas piden usuario y clave.
-  Los links de firma que se mandan al cliente NO piden login.
-  Es una proteccion basica: frena a quien encuentre el link, pero no es
-  seguridad fuerte (el repositorio es publico).
-  Para cambiar usuario o clave: pedirle a Claude el hash nuevo y reemplazarlo
-  en los 3 archivos (index.html, cotizador/index.html, altas/index.html).
+Para publicar: subir/reemplazar TODOS estos archivos en la carpeta de GitHub y esperar el tilde verde en Actions. Abrir con Ctrl+F5.
+El botón "Cotizador" del inicio apunta a la dirección que está en index.html (línea COTIZADOR_URL).
+Los links de firma que ya se enviaron (index.html#c=...) siguen funcionando: se redirigen solos a alta.html.
